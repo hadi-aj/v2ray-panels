@@ -1,0 +1,19 @@
+{
+    "name": "hadi-aj/v2ray-panels",
+    "description": "A PHP client library for integrating with Sanaea and Marzban panels, providing a simple interface to manage and interact with VPN services programmatically.",
+    "require": {
+        "guzzlehttp/guzzle": "^7.9"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "HadiAj\\V2rayPanels\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Hadi Alizadeh Jalali",
+            "email": "hadi.alizadeh.jalali@gmail.com"
+        }
+    ]
+}
